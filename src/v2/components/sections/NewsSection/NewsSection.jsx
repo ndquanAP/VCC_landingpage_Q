@@ -268,7 +268,6 @@ function NewsSection() {
       description: t('news_item_10_description'),
       content: [
         {
-
           detail: t('news_item_10_detail_1'),
         },
         {
@@ -276,7 +275,63 @@ function NewsSection() {
           detail: t('news_item_10_detail_2'),
         },
       ]
-    },  
+    },
+    {
+      id: 11,
+      img: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/1.1.png`,
+      link: "https://example.com/news/1",
+      time: t('news_item_11_time'),
+      title: t('news_item_11_title'),
+      description: t('news_item_11_description'),
+      content: [
+        {
+          detail: t('news_item_11_detail_1'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/1.1.png`,
+          detail: t('news_item_11_detail_2'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/1.2.png`,
+          detail: t('news_item_11_detail_3'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/1.3.png`,
+          detail: t('news_item_11_detail_4'),
+        },
+      ]
+    }, 
+    {
+      id: 12,
+      img: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/2.1.png`,
+      link: "https://example.com/news/1",
+      time: t('news_item_12_time'),
+      title: t('news_item_12_title'),
+      description: t('news_item_12_description'),
+      content: [
+        {
+          detail: t('news_item_12_detail_1'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/2.1.png`,
+          detail: t('news_item_12_detail_2'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/2.2.png`,
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/2.3.png`,
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/2.4.png`,
+          detail: t('news_item_12_detail_3'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/191026/2.5.png`,
+          detail: t('news_item_12_detail_4'),
+        },
+      ]
+    }, 
   ];
 
   const [selectedNews, setSelectedNews] = useState(null);
