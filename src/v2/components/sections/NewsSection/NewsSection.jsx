@@ -332,6 +332,27 @@ function NewsSection() {
         },
       ]
     }, 
+     {
+      id: 13,
+      img: `${import.meta.env.BASE_URL}src/v2/assets/news/071226/1.png`,
+      link: "https://example.com/news/1",
+      time: t('news_item_13_time'),
+      title: t('news_item_13_title'),
+      description: t('news_item_12_description'),
+      content: [
+        {
+          detail: t('news_item_13_detail_1'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/071226/1.png`,
+          detail: t('news_item_12_detail_2'),
+        },
+        {
+          image: `${import.meta.env.BASE_URL}src/v2/assets/news/071226/2.png`,
+          detail: t('news_item_13_detail_3'),
+        },
+      ]
+    }, 
   ];
 
   const [selectedNews, setSelectedNews] = useState(null);
